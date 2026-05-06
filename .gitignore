@@ -1,2 +1,6 @@
 /client/*
 /tmp/*
+.env
+mobile/.env
+server/.env
+node_modules
